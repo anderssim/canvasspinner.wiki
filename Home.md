@@ -1,1 +1,1 @@
-The aim of this project is to provide a set of highly customizable and lightweith spinners. 
+The aim of this project is to provide a set of highly customizable and lightweigth spinners. 
