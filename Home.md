@@ -1,7 +1,1 @@
-Welcome to the canvasspinner wiki!
-
-
-`var obj = {
-   item : 'x',
-   thing : 'y'
-}`
+The aim of this project is to provide a set of highly customizable and lightweith spinners. 
